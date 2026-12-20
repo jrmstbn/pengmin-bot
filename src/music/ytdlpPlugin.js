@@ -22,6 +22,7 @@ const { PlayableExtractorPlugin, Song } = require("distube");
 const { execFile } = require("child_process");
 const path = require("path");
 const logger = require("../utils/logger");
+const { ytdlpCookieArgs } = require("./ytdlpOptions");
 
 // Reuse the bundled binary that @distube/yt-dlp ships.
 const YTDLP_BIN = path.join(
@@ -40,12 +41,13 @@ const YT_PATTERNS = [
 /**
  * Run yt-dlp and return parsed JSON from stdout only.
  * stderr is captured separately and never mixed into the JSON.
+ * Cookie-authentication args from ytdlpOptions are appended to every invocation.
  */
 function ytdlpExec(args) {
   return new Promise((resolve, reject) => {
     execFile(
       YTDLP_BIN,
-      args,
+      [...args, ...ytdlpCookieArgs()],
       { maxBuffer: 50 * 1024 * 1024 },
       (err, stdout, stderr) => {
         if (err) {
@@ -65,7 +67,6 @@ function ytdlpExec(args) {
 const BASE_FLAGS = [
   "--dump-single-json",
   "--no-warnings",
-  "--no-call-home",
   "--prefer-free-formats",
   "--skip-download",
   "--simulate",
@@ -128,13 +129,7 @@ class YtDlpSafePlugin extends PlayableExtractorPlugin {
 
     const info = await ytdlpExec([
       song.url,
-      "--dump-single-json",
-      "--no-warnings",
-      "--no-call-home",
-      "--prefer-free-formats",
-      "--skip-download",
-      "--simulate",
-      "--quiet",
+      ...BASE_FLAGS,
       "--format", "ba/ba*",
     ]);
 

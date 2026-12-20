@@ -27,6 +27,7 @@ const {
   createErrorEmbed,
   formatDuration,
 } = require("../../music/musicUtils");
+const { ytdlpCookieArgs, describeYtdlpError } = require("../../music/ytdlpOptions");
 const logger = require("../../utils/logger");
 
 // Reuse the same yt-dlp binary path that musicManager uses.
@@ -54,6 +55,8 @@ function searchYouTube(query, count) {
         "--skip-download",
         "--simulate",
         "--quiet",
+        "--ignore-errors", // one gated entry must not abort the whole search
+        ...ytdlpCookieArgs(),
       ],
       { maxBuffer: 50 * 1024 * 1024 },
       (err, stdout, stderr) => {
@@ -61,7 +64,8 @@ function searchYouTube(query, count) {
         try {
           const data = JSON.parse(stdout);
           // ytsearch returns a playlist-style wrapper with an entries array.
-          resolve(data.entries ?? [data]);
+          // Entries can be null when yt-dlp skips a failed entry.
+          resolve((data.entries ?? [data]).filter((entry) => entry?.webpage_url || entry?.url));
         } catch (parseErr) {
           reject(new Error(`yt-dlp JSON parse failed: ${stdout.slice(0, 200)}`));
         }
@@ -114,7 +118,9 @@ module.exports = {
     } catch (err) {
       logger.error(`[Search] yt-dlp search failed for "${query}":`, err.message);
       return interaction.editReply({
-        embeds: [createErrorEmbed("Search failed. Try a different query or use `/music play` directly.")],
+        embeds: [createErrorEmbed(
+          describeYtdlpError(err) ?? "Search failed. Try a different query or use `/music play` directly."
+        )],
       });
     }
 
@@ -221,7 +227,9 @@ module.exports = {
         logger.error(`[Search] DisTube play error [${guildId}]:`, error);
         interaction.editReply({
           content: "",
-          embeds: [createErrorEmbed("Failed to play that song. Try a different one.")],
+          embeds: [createErrorEmbed(
+            describeYtdlpError(error) ?? "Failed to play that song. Try a different one."
+          )],
           components: [],
         }).catch(() => {});
       },
@@ -235,7 +243,9 @@ module.exports = {
       logger.error(`[Search] Play error [${guildId}]:`, err);
       interaction.editReply({
         content: "",
-        embeds: [createErrorEmbed("An error occurred while processing your request.")],
+        embeds: [createErrorEmbed(
+          describeYtdlpError(err) ?? "An error occurred while processing your request."
+        )],
         components: [],
       }).catch(() => {});
     }

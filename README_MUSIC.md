@@ -241,6 +241,7 @@ For detailed setup, see [MUSIC_SETUP.md](MUSIC_SETUP.md).
 - Check bot permissions
 - Verify FFmpeg installation
 - Review error messages
+- If YouTube blocks extraction ("Sign in to confirm you're not a bot"), set `YTDLP_COOKIES_FILE` — see MUSIC_SETUP.md
 
 ---
 

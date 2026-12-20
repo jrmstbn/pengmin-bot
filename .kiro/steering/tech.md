@@ -42,6 +42,13 @@
 | `LOG_LEVEL` | `info` | Logging verbosity |
 | `REGISTER_COMMANDS` | `false` | Set `true` once per deploy to register slash commands (music and fun files load as `/music` and `/games` subcommands; utility files stay flat) |
 
+**Music extraction (optional):**
+
+| Variable | Default | Purpose |
+|---|---|---|
+| `YTDLP_COOKIES_FILE` | — | Path to an exported YouTube `cookies.txt`, passed to every yt-dlp invocation as `--cookies`. Fixes YouTube's "Sign in to confirm you're not a bot" block on search and stream extraction. Relative paths resolve against the bot's working directory. See instructions/music/MUSIC_SETUP.md for export steps. |
+| `YTDLP_COOKIES_FROM_BROWSER` | — | Browser profile passed to yt-dlp `--cookies-from-browser` (e.g. `chrome`, `edge`, `firefox`). Used only when `YTDLP_COOKIES_FILE` is unset or points to a missing file; can fail when the bot runs as a service. |
+
 **AI tuning (optional):**
 
 | Variable | Default | Purpose |

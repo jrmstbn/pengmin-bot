@@ -15,6 +15,7 @@ const {
   createAddedToQueueEmbed,
   createErrorEmbed,
 } = require("../../music/musicUtils");
+const { describeYtdlpError } = require("../../music/ytdlpOptions");
 const logger = require("../../utils/logger");
 
 module.exports = {
@@ -101,7 +102,9 @@ module.exports = {
         clearTimeout(timeoutId);
         logger.error(`DisTube play error [${guildId}]:`, error);
         interaction.editReply({
-          embeds: [createErrorEmbed("Failed to play that song. Try a different search or URL.")],
+          embeds: [createErrorEmbed(
+            describeYtdlpError(error) ?? "Failed to play that song. Try a different search or URL."
+          )],
         }).catch(() => {});
       },
     });
@@ -113,7 +116,9 @@ module.exports = {
       musicManager.clearPendingCallback(guildId);
       logger.error(`Play command error [${guildId}]:`, err);
       interaction.editReply({
-        embeds: [createErrorEmbed("An error occurred while processing your request.")],
+        embeds: [createErrorEmbed(
+          describeYtdlpError(err) ?? "An error occurred while processing your request."
+        )],
       }).catch(() => {});
     }
   },

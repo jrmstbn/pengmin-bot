@@ -137,6 +137,36 @@ Use the other commands:
 2. Use a direct YouTube URL instead
 3. Check internet connection
 
+### "Sign in to confirm you're not a bot" (YouTube cookie block)
+
+**Symptom:** `/music play` or `/music search` fails and the log shows
+`ERROR: [youtube] <id>: Sign in to confirm you're not a bot. ... Use --cookies-from-browser or --cookies ...`
+YouTube intermittently demands cookie authentication for extraction from a given machine/IP.
+An up-to-date yt-dlp binary does not prevent this, so the fix is to supply cookies.
+
+**Fix — export a YouTube cookies.txt (preferred):**
+
+1. In the browser profile you use for YouTube, install a cookie-export extension
+   ("Get cookies.txt LOCALLY" for Chrome/Edge, "cookies.txt" for Firefox).
+2. While signed in to youtube.com, use the extension to export cookies for
+   youtube.com in Netscape format.
+3. Save the file as `youtube-cookies.txt` in the bot's working directory
+   (repo root). That filename is gitignored — never commit or share it, since
+   it contains live session credentials.
+4. Add to `.env` and restart the bot:
+
+```env
+YTDLP_COOKIES_FILE=./youtube-cookies.txt
+```
+
+**Alternative — read cookies straight from the browser:** set
+`YTDLP_COOKIES_FROM_BROWSER=chrome` (or `edge`, `firefox`) in `.env` and restart.
+yt-dlp reads that browser's cookie store directly. This can fail when the bot
+runs as a service or the browser locks its profile, so prefer the cookies file.
+
+Both settings are optional. Without them the bot behaves exactly as before, and
+cookie contents are never logged.
+
 ## Common Issues
 
 ### FFmpeg Not Found

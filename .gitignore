@@ -25,3 +25,7 @@ npm-debug.log*
 
 # Data files
 youtube.data.json
+# YouTube cookies exported for yt-dlp (never commit — contains session credentials)
+cookies.txt
+*.cookies.txt
+youtube-cookies.txt

@@ -13,6 +13,7 @@
 const { DisTube, RepeatMode } = require("distube");
 const { download } = require("@distube/yt-dlp");
 const { YtDlpSafePlugin } = require("./ytdlpPlugin");
+const { ytdlpCookieArgs } = require("./ytdlpOptions");
 const ffmpegPath = require("ffmpeg-static");
 const { execSync, execFile } = require("child_process");
 const path = require("path");
@@ -36,7 +37,16 @@ function ytdlpJson(query) {
   return new Promise((resolve, reject) => {
     execFile(
       YTDLP_BIN,
-      [query, "--dump-single-json", "--no-warnings", "--skip-download", "--simulate", "--quiet"],
+      [
+        query,
+        "--dump-single-json",
+        "--no-warnings",
+        "--skip-download",
+        "--simulate",
+        "--quiet",
+        "--ignore-errors", // one gated search entry must not abort the whole search
+        ...ytdlpCookieArgs(),
+      ],
       { maxBuffer: 50 * 1024 * 1024 }, // 50MB — info JSON can be large
       (err, stdout, stderr) => {
         if (err) return reject(new Error(stderr || err.message));
@@ -266,8 +276,9 @@ class MusicManager {
       try {
         logger.debug(`Resolving text query via yt-dlp: "${query}"`);
         const result = await ytdlpJson(`ytsearch:${query}`);
-        // ytsearch returns a playlist wrapper — first entry is the top result
-        const entry = result.entries?.[0] ?? result;
+        // ytsearch returns a playlist wrapper — first playable entry is the top
+        // result. Entries can be null when yt-dlp skips a failed entry.
+        const entry = result.entries?.find((e) => e?.webpage_url) ?? result;
         if (!entry?.webpage_url) throw new Error("No URL in yt-dlp result");
         resolvedUrl = entry.webpage_url;
         logger.debug(`Resolved to URL: ${resolvedUrl}`);
