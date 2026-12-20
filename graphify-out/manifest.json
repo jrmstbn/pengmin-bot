@@ -322,5 +322,137 @@
     "seen": 1797751049.1008322,
     "ast_hash": "5dba850250a60e1edf7c88033340a7e3",
     "semantic_hash": "5dba850250a60e1edf7c88033340a7e3"
+  },
+  ".kiro/specs/ai-feature-maximization/design.md": {
+    "mtime": 1781418533.241565,
+    "seen": 1797751254.3858018,
+    "ast_hash": "588456b601fca4b109a3d3bb16f65fd1",
+    "semantic_hash": ""
+  },
+  ".kiro/specs/ai-feature-maximization/requirements.md": {
+    "mtime": 1781523742.499505,
+    "seen": 1797751254.3858037,
+    "ast_hash": "ff7444f47488b7cf1032110cd0767059",
+    "semantic_hash": ""
+  },
+  ".kiro/specs/ai-feature-maximization/tasks.md": {
+    "mtime": 1784979943.5227292,
+    "seen": 1797751254.3858051,
+    "ast_hash": "67c8cafcf990ca1b7806859b7b7fa1dc",
+    "semantic_hash": ""
+  },
+  ".kiro/specs/phase-1-games/design.md": {
+    "mtime": 1785050048.6441822,
+    "seen": 1797751254.385806,
+    "ast_hash": "c2d6c6540d37b1acff4b8edc1d61a5b0",
+    "semantic_hash": ""
+  },
+  ".kiro/specs/phase-1-games/requirements.md": {
+    "mtime": 1785049837.6743658,
+    "seen": 1797751254.385807,
+    "ast_hash": "05204097df29fa1c74a7e28464d2781c",
+    "semantic_hash": ""
+  },
+  ".kiro/specs/phase-1-games/tasks.md": {
+    "mtime": 1785051039.3451982,
+    "seen": 1797751254.3858082,
+    "ast_hash": "97ae440e484981a9b5db9806017825b0",
+    "semantic_hash": ""
+  },
+  ".kiro/steering/product.md": {
+    "mtime": 1781341455.529102,
+    "seen": 1797751254.385809,
+    "ast_hash": "37406e3914d636f20be9734cf7130208",
+    "semantic_hash": ""
+  },
+  ".kiro/steering/structure.md": {
+    "mtime": 1781341495.1676178,
+    "seen": 1797751254.38581,
+    "ast_hash": "e132b983959d12d28503158fe87b0b48",
+    "semantic_hash": ""
+  },
+  ".kiro/steering/tech.md": {
+    "mtime": 1791045892.418033,
+    "seen": 1797751254.3858109,
+    "ast_hash": "e7675e6441ae9217a4eb388c359ebbe6",
+    "semantic_hash": ""
+  },
+  "README_MUSIC.md": {
+    "mtime": 1779623421.087578,
+    "seen": 1797751254.385812,
+    "ast_hash": "ecac2ca05cd00d24e89cf1be37c10f85",
+    "semantic_hash": ""
+  },
+  "data/context.md": {
+    "mtime": 1775989090.3333912,
+    "seen": 1797751254.385813,
+    "ast_hash": "ac667c7bfd32b960c224cee654a57d62",
+    "semantic_hash": ""
+  },
+  "data/persona.md": {
+    "mtime": 1779619678.821978,
+    "seen": 1797751254.385814,
+    "ast_hash": "e8d847a0374dc6861d9adaccc0ed228b",
+    "semantic_hash": ""
+  },
+  "instructions/music/DEPLOYMENT_CHECKLIST.md": {
+    "mtime": 1775990339.7804456,
+    "seen": 1797751254.3858154,
+    "ast_hash": "fdf3eb2cd204c97c2908cfda6d4005f9",
+    "semantic_hash": ""
+  },
+  "instructions/music/IMPLEMENTATION_COMPLETE.md": {
+    "mtime": 1775990316.9302177,
+    "seen": 1797751254.3858163,
+    "ast_hash": "6f42cea4e222a48950b3b2629f91d574",
+    "semantic_hash": ""
+  },
+  "instructions/music/MUSIC_ARCHITECTURE.md": {
+    "mtime": 1775990198.1427932,
+    "seen": 1797751254.385817,
+    "ast_hash": "ea8198f0aac0e764e994823c3deb6b0d",
+    "semantic_hash": ""
+  },
+  "instructions/music/MUSIC_COMMANDS.md": {
+    "mtime": 1775990149.4254115,
+    "seen": 1797751254.385818,
+    "ast_hash": "ed177dbd0dc1f19db4ba9bb462266a28",
+    "semantic_hash": ""
+  },
+  "instructions/music/MUSIC_COMPLETION_REPORT.md": {
+    "mtime": 1775990242.8850474,
+    "seen": 1797751254.385819,
+    "ast_hash": "58c01581725744186757bef7559cce73",
+    "semantic_hash": ""
+  },
+  "instructions/music/MUSIC_IMPLEMENTATION.md": {
+    "mtime": 1775990169.5941463,
+    "seen": 1797751254.3858202,
+    "ast_hash": "4104dac5c81ccb27a28f65eb662a7a6f",
+    "semantic_hash": ""
+  },
+  "instructions/music/MUSIC_QUICK_REFERENCE.md": {
+    "mtime": 1775990215.932339,
+    "seen": 1797751254.385821,
+    "ast_hash": "bbcd6ed58c90f59da4026803f5443cba",
+    "semantic_hash": ""
+  },
+  "instructions/music/MUSIC_SETUP.md": {
+    "mtime": 1775990131.706803,
+    "seen": 1797751254.3858223,
+    "ast_hash": "1c83e7e211db4094be8d4534669c0a22",
+    "semantic_hash": ""
+  },
+  "instructions/music/MUSIC_SUMMARY.md": {
+    "mtime": 1775990286.9481342,
+    "seen": 1797751254.385823,
+    "ast_hash": "c0e712a1e4f923691d8663562902f7fe",
+    "semantic_hash": ""
+  },
+  "instructions/music/MUSIC_SYSTEM.md": {
+    "mtime": 1775990119.8311746,
+    "seen": 1797751254.385824,
+    "ast_hash": "1f458367066d2e20cfad9c3158b97837",
+    "semantic_hash": ""
   }
 }
