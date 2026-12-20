@@ -1,0 +1,326 @@
+{
+  "index.js": {
+    "mtime": 1781344885.3752007,
+    "seen": 1797751049.100763,
+    "ast_hash": "32f8baac3acdbdadb22076020af5c614",
+    "semantic_hash": "32f8baac3acdbdadb22076020af5c614"
+  },
+  "package.json": {
+    "mtime": 1784981820.7173302,
+    "seen": 1797751049.1007695,
+    "ast_hash": "36d95ca8e8963c96589314d15758f214",
+    "semantic_hash": "36d95ca8e8963c96589314d15758f214"
+  },
+  "scripts/auth.js": {
+    "mtime": 1781344897.2557693,
+    "seen": 1797751049.1007726,
+    "ast_hash": "37503bf2a34745e8f08c998394f466a6",
+    "semantic_hash": "37503bf2a34745e8f08c998394f466a6"
+  },
+  "scripts/check-db.js": {
+    "mtime": 1781346594.994033,
+    "seen": 1797751049.100774,
+    "ast_hash": "864ded2798cae4e5ad7759ee54045d3e",
+    "semantic_hash": "864ded2798cae4e5ad7759ee54045d3e"
+  },
+  "scripts/migrate.js": {
+    "mtime": 1781347722.657182,
+    "seen": 1797751049.1007755,
+    "ast_hash": "07d53651f6451ae9e75c61d8b596ad4f",
+    "semantic_hash": "07d53651f6451ae9e75c61d8b596ad4f"
+  },
+  "src/ai/aiController.js": {
+    "mtime": 1791045775.4992774,
+    "seen": 1797751049.1007767,
+    "ast_hash": "5c556dfcf6df790a481cbf33b8aed9f2",
+    "semantic_hash": "5c556dfcf6df790a481cbf33b8aed9f2"
+  },
+  "src/ai/aiService.js": {
+    "mtime": 1791045860.750071,
+    "seen": 1797751049.100778,
+    "ast_hash": "8a15d8126a22bd41cdaf990dec4ae62d",
+    "semantic_hash": "8a15d8126a22bd41cdaf990dec4ae62d"
+  },
+  "src/ai/chains.js": {
+    "mtime": 1791045852.6750124,
+    "seen": 1797751049.100779,
+    "ast_hash": "1cdce5efe0fd35e29c07f812662944d6",
+    "semantic_hash": "1cdce5efe0fd35e29c07f812662944d6"
+  },
+  "src/ai/moderationService.js": {
+    "mtime": 1784979339.027936,
+    "seen": 1797751049.1007798,
+    "ast_hash": "bc137577a65f6d7a560acf76e1c6d9f1",
+    "semantic_hash": "bc137577a65f6d7a560acf76e1c6d9f1"
+  },
+  "src/ai/personaManager.js": {
+    "mtime": 1781347587.1687999,
+    "seen": 1797751049.100781,
+    "ast_hash": "afd50e2c0615b7d3d85e6985d5feb755",
+    "semantic_hash": "afd50e2c0615b7d3d85e6985d5feb755"
+  },
+  "src/ai/proactiveEngine.js": {
+    "mtime": 1784979514.4454184,
+    "seen": 1797751049.1007822,
+    "ast_hash": "955b95def628e424b1868946730c0eb1",
+    "semantic_hash": "955b95def628e424b1868946730c0eb1"
+  },
+  "src/ai/prompts.js": {
+    "mtime": 1784979366.779307,
+    "seen": 1797751049.1007833,
+    "ast_hash": "ba1ad09c82b55b44db4b88e0888fda4a",
+    "semantic_hash": "ba1ad09c82b55b44db4b88e0888fda4a"
+  },
+  "src/ai/sentimentAnalyzer.js": {
+    "mtime": 1784979207.3731637,
+    "seen": 1797751049.1007843,
+    "ast_hash": "d435a06cc4206fa4a0f22a89b42f1392",
+    "semantic_hash": "d435a06cc4206fa4a0f22a89b42f1392"
+  },
+  "src/ai/skillChain.js": {
+    "mtime": 1784979074.477625,
+    "seen": 1797751049.1007855,
+    "ast_hash": "621386849cc0b8a6ba7db2bb67655176",
+    "semantic_hash": "621386849cc0b8a6ba7db2bb67655176"
+  },
+  "src/ai/streamingResponder.js": {
+    "mtime": 1784979423.693271,
+    "seen": 1797751049.1007867,
+    "ast_hash": "c7632a1a36cd96b7adc3b65c15cd3e92",
+    "semantic_hash": "c7632a1a36cd96b7adc3b65c15cd3e92"
+  },
+  "src/ai/toolRegistry.js": {
+    "mtime": 1784978581.982166,
+    "seen": 1797751049.1007876,
+    "ast_hash": "8af4529c7516786b66140bd2abbf02d1",
+    "semantic_hash": "8af4529c7516786b66140bd2abbf02d1"
+  },
+  "src/ai/tools.js": {
+    "mtime": 1784978657.8370547,
+    "seen": 1797751049.100789,
+    "ast_hash": "6b0cc00e4e794d0ede1c4536e85ca457",
+    "semantic_hash": "6b0cc00e4e794d0ede1c4536e85ca457"
+  },
+  "src/ai/visionService.js": {
+    "mtime": 1784979231.5088098,
+    "seen": 1797751049.1007898,
+    "ast_hash": "b05186d95264048d45d3cf6d371bb603",
+    "semantic_hash": "b05186d95264048d45d3cf6d371bb603"
+  },
+  "src/bot.js": {
+    "mtime": 1784979528.3968399,
+    "seen": 1797751049.1007907,
+    "ast_hash": "a6492fd74f17bfe7c995ab7bc7ed5053",
+    "semantic_hash": "a6492fd74f17bfe7c995ab7bc7ed5053"
+  },
+  "src/commands/fun/coinflip.js": {
+    "mtime": 1791046538.8852272,
+    "seen": 1797751049.1007917,
+    "ast_hash": "f07b9ac80e697649f49e41571771e8b5",
+    "semantic_hash": "f07b9ac80e697649f49e41571771e8b5"
+  },
+  "src/commands/fun/gameUtils.js": {
+    "mtime": 1785050232.3294103,
+    "seen": 1797751049.100793,
+    "ast_hash": "5d94a491b7bb11c93d52a5bea312fc29",
+    "semantic_hash": "5d94a491b7bb11c93d52a5bea312fc29"
+  },
+  "src/commands/fun/gif.js": {
+    "mtime": 1779621543.2798333,
+    "seen": 1797751049.1007938,
+    "ast_hash": "ef631ced223aa5a9c685f823e5ff23c5",
+    "semantic_hash": "ef631ced223aa5a9c685f823e5ff23c5"
+  },
+  "src/commands/fun/guess.js": {
+    "mtime": 1779621543.2818387,
+    "seen": 1797751049.1007957,
+    "ast_hash": "3f8519342902caac92d727687184106c",
+    "semantic_hash": "3f8519342902caac92d727687184106c"
+  },
+  "src/commands/fun/rps.js": {
+    "mtime": 1791046528.2423582,
+    "seen": 1797751049.100797,
+    "ast_hash": "769d8c44ae1a8377db3ddbafd44fe8e1",
+    "semantic_hash": "769d8c44ae1a8377db3ddbafd44fe8e1"
+  },
+  "src/commands/fun/trivia.js": {
+    "mtime": 1785050273.5824633,
+    "seen": 1797751049.1007981,
+    "ast_hash": "caf0d3bc46dd5fe3743aed59dde452fa",
+    "semantic_hash": "caf0d3bc46dd5fe3743aed59dde452fa"
+  },
+  "src/commands/fun/wordscramble.js": {
+    "mtime": 1785050342.680226,
+    "seen": 1797751049.1007993,
+    "ast_hash": "4571107fd0feaa0eb0c1eafdb48a17dc",
+    "semantic_hash": "4571107fd0feaa0eb0c1eafdb48a17dc"
+  },
+  "src/commands/music/leave.js": {
+    "mtime": 1779621543.2844563,
+    "seen": 1797751049.1008005,
+    "ast_hash": "9b61157d98a47e0042d49a55ee27d3fc",
+    "semantic_hash": "9b61157d98a47e0042d49a55ee27d3fc"
+  },
+  "src/commands/music/loop.js": {
+    "mtime": 1779621543.2864573,
+    "seen": 1797751049.1008015,
+    "ast_hash": "394aec9cbca15584af0830d1f4ca0c8b",
+    "semantic_hash": "394aec9cbca15584af0830d1f4ca0c8b"
+  },
+  "src/commands/music/nowplaying.js": {
+    "mtime": 1779621543.2887962,
+    "seen": 1797751049.100803,
+    "ast_hash": "e2087de6f332a81ff933c912442b08ae",
+    "semantic_hash": "e2087de6f332a81ff933c912442b08ae"
+  },
+  "src/commands/music/pause.js": {
+    "mtime": 1779621543.2887962,
+    "seen": 1797751049.100804,
+    "ast_hash": "54f9949c8d28a6ddaa690d19203175a6",
+    "semantic_hash": "54f9949c8d28a6ddaa690d19203175a6"
+  },
+  "src/commands/music/play.js": {
+    "mtime": 1779621990.003317,
+    "seen": 1797751049.100805,
+    "ast_hash": "915ec4e157422399481effa28e4ea6eb",
+    "semantic_hash": "915ec4e157422399481effa28e4ea6eb"
+  },
+  "src/commands/music/queue.js": {
+    "mtime": 1779621543.2936502,
+    "seen": 1797751049.1008067,
+    "ast_hash": "d3c5583efa78d478d6dd14b369d9ca3f",
+    "semantic_hash": "d3c5583efa78d478d6dd14b369d9ca3f"
+  },
+  "src/commands/music/resume.js": {
+    "mtime": 1779621543.2956944,
+    "seen": 1797751049.1008077,
+    "ast_hash": "716b31351fbf0e50e1de5c6a499f8758",
+    "semantic_hash": "716b31351fbf0e50e1de5c6a499f8758"
+  },
+  "src/commands/music/search.js": {
+    "mtime": 1781344933.8562129,
+    "seen": 1797751049.1008086,
+    "ast_hash": "dab6b94f2dcbdc69aa133b507566c343",
+    "semantic_hash": "dab6b94f2dcbdc69aa133b507566c343"
+  },
+  "src/commands/music/skip.js": {
+    "mtime": 1779621543.2980585,
+    "seen": 1797751049.10081,
+    "ast_hash": "4ad337734db421d01b9bb657bcf53162",
+    "semantic_hash": "4ad337734db421d01b9bb657bcf53162"
+  },
+  "src/commands/music/stop.js": {
+    "mtime": 1779621543.299798,
+    "seen": 1797751049.100811,
+    "ast_hash": "0dcf1b358c35abc33ee6830602c3d7f2",
+    "semantic_hash": "0dcf1b358c35abc33ee6830602c3d7f2"
+  },
+  "src/commands/music/volume.js": {
+    "mtime": 1779621543.299798,
+    "seen": 1797751049.100812,
+    "ast_hash": "8be65a4ddaccf1157af0291feed402cf",
+    "semantic_hash": "8be65a4ddaccf1157af0291feed402cf"
+  },
+  "src/commands/utility/help.js": {
+    "mtime": 1779621543.303543,
+    "seen": 1797751049.1008134,
+    "ast_hash": "ea4f2349328a41f438bbcf53b02e7f45",
+    "semantic_hash": "ea4f2349328a41f438bbcf53b02e7f45"
+  },
+  "src/commands/utility/memory.js": {
+    "mtime": 1781347645.6885264,
+    "seen": 1797751049.1008143,
+    "ast_hash": "16e4d7ddfd2450832dc7f9104e5576a0",
+    "semantic_hash": "16e4d7ddfd2450832dc7f9104e5576a0"
+  },
+  "src/commands/utility/persona.js": {
+    "mtime": 1781347704.7450159,
+    "seen": 1797751049.1008153,
+    "ast_hash": "e46057380296182941376dc32dc40991",
+    "semantic_hash": "e46057380296182941376dc32dc40991"
+  },
+  "src/commands/utility/ping.js": {
+    "mtime": 1779621543.3090553,
+    "seen": 1797751049.1008165,
+    "ast_hash": "6743482c3f569b1f21124aa889b98665",
+    "semantic_hash": "6743482c3f569b1f21124aa889b98665"
+  },
+  "src/commands/utility/proactive.js": {
+    "mtime": 1784979549.0654585,
+    "seen": 1797751049.1008174,
+    "ast_hash": "42d815a5d0a44e3999d30fcc51c185f5",
+    "semantic_hash": "42d815a5d0a44e3999d30fcc51c185f5"
+  },
+  "src/commands/utility/userinfo.js": {
+    "mtime": 1779621543.3110626,
+    "seen": 1797751049.1008186,
+    "ast_hash": "17befeff70802e4dfda8e070682bec0a",
+    "semantic_hash": "17befeff70802e4dfda8e070682bec0a"
+  },
+  "src/handlers/commandHandler.js": {
+    "mtime": 1775986735.9332943,
+    "seen": 1797751049.1008203,
+    "ast_hash": "e463810c7794f39ea50bab5c758e8099",
+    "semantic_hash": "e463810c7794f39ea50bab5c758e8099"
+  },
+  "src/memory/database.js": {
+    "mtime": 1784979297.9044359,
+    "seen": 1797751049.1008217,
+    "ast_hash": "880f1549ec9e1905e8ead00cf7a45eed",
+    "semantic_hash": "880f1549ec9e1905e8ead00cf7a45eed"
+  },
+  "src/memory/memoryManager.js": {
+    "mtime": 1784979315.5895708,
+    "seen": 1797751049.1008227,
+    "ast_hash": "ed0551889459f8d44e068364da8e62c1",
+    "semantic_hash": "ed0551889459f8d44e068364da8e62c1"
+  },
+  "src/memory/userProfileStore.js": {
+    "mtime": 1784979251.8263924,
+    "seen": 1797751049.100824,
+    "ast_hash": "07715f380265b2521c6c4a74fe730d4b",
+    "semantic_hash": "07715f380265b2521c6c4a74fe730d4b"
+  },
+  "src/middleware/rateLimiter.js": {
+    "mtime": 1775986299.632269,
+    "seen": 1797751049.1008253,
+    "ast_hash": "ff400a8b83ae4a961e9ca109155c515b",
+    "semantic_hash": "ff400a8b83ae4a961e9ca109155c515b"
+  },
+  "src/middleware/security.js": {
+    "mtime": 1775986896.44132,
+    "seen": 1797751049.1008267,
+    "ast_hash": "4e2b6dee34bcafc7bb68314ed29b6e73",
+    "semantic_hash": "4e2b6dee34bcafc7bb68314ed29b6e73"
+  },
+  "src/music/musicManager.js": {
+    "mtime": 1781349303.554279,
+    "seen": 1797751049.1008275,
+    "ast_hash": "7e7f7fdd729def47776bae72b1a9cb77",
+    "semantic_hash": "7e7f7fdd729def47776bae72b1a9cb77"
+  },
+  "src/music/musicUtils.js": {
+    "mtime": 1775990033.619455,
+    "seen": 1797751049.1008284,
+    "ast_hash": "7d7dcc96b5a430752d26ec68845b57a1",
+    "semantic_hash": "7d7dcc96b5a430752d26ec68845b57a1"
+  },
+  "src/music/ytdlpPlugin.js": {
+    "mtime": 1781349682.8708906,
+    "seen": 1797751049.1008298,
+    "ast_hash": "4e740f6ddcd15a0e0c5fadfd0d8da3e5",
+    "semantic_hash": "4e740f6ddcd15a0e0c5fadfd0d8da3e5"
+  },
+  "src/utils/helpers.js": {
+    "mtime": 1775986294.208293,
+    "seen": 1797751049.1008313,
+    "ast_hash": "674410ccd5e11b4e0199347d4adebec3",
+    "semantic_hash": "674410ccd5e11b4e0199347d4adebec3"
+  },
+  "src/utils/logger.js": {
+    "mtime": 1775986485.4073703,
+    "seen": 1797751049.1008322,
+    "ast_hash": "5dba850250a60e1edf7c88033340a7e3",
+    "semantic_hash": "5dba850250a60e1edf7c88033340a7e3"
+  }
+}
