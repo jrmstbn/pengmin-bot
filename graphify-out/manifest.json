@@ -180,9 +180,9 @@
     "semantic_hash": ""
   },
   "src/commands/music/play.js": {
-    "mtime": 1797752401.481011,
-    "seen": 1797752481.8484402,
-    "ast_hash": "48459e363f0fa6c22b13b4ea7cae98ba",
+    "mtime": 1797753520.7364018,
+    "seen": 1797753670.194749,
+    "ast_hash": "187bc6d314eb5d38cae5ad118a2a4aae",
     "semantic_hash": ""
   },
   "src/commands/music/queue.js": {
@@ -198,9 +198,9 @@
     "semantic_hash": ""
   },
   "src/commands/music/search.js": {
-    "mtime": 1797752418.6327753,
-    "seen": 1797752481.8484437,
-    "ast_hash": "d62b722adcc2689712145b1ee9796f9a",
+    "mtime": 1797753793.4188933,
+    "seen": 1797753902.5664716,
+    "ast_hash": "144a0410c7e899c52647729c0d3c7467",
     "semantic_hash": ""
   },
   "src/commands/music/skip.js": {
@@ -294,10 +294,10 @@
     "semantic_hash": "4e2b6dee34bcafc7bb68314ed29b6e73"
   },
   "src/music/musicManager.js": {
-    "mtime": 1781349303.554279,
-    "seen": 1797751049.1008275,
-    "ast_hash": "7e7f7fdd729def47776bae72b1a9cb77",
-    "semantic_hash": "7e7f7fdd729def47776bae72b1a9cb77"
+    "mtime": 1797753793.339733,
+    "seen": 1797753902.5665588,
+    "ast_hash": "eff6067b3f61e0b87731180ff1ed998f",
+    "semantic_hash": ""
   },
   "src/music/musicUtils.js": {
     "mtime": 1775990033.619455,
@@ -306,10 +306,10 @@
     "semantic_hash": "7d7dcc96b5a430752d26ec68845b57a1"
   },
   "src/music/ytdlpPlugin.js": {
-    "mtime": 1781349682.8708906,
-    "seen": 1797751049.1008298,
-    "ast_hash": "4e740f6ddcd15a0e0c5fadfd0d8da3e5",
-    "semantic_hash": "4e740f6ddcd15a0e0c5fadfd0d8da3e5"
+    "mtime": 1797753638.7430599,
+    "seen": 1797753670.194777,
+    "ast_hash": "977cfab9939c373451cf3c5da992e346",
+    "semantic_hash": ""
   },
   "src/utils/helpers.js": {
     "mtime": 1775986294.208293,
@@ -372,15 +372,15 @@
     "semantic_hash": ""
   },
   ".kiro/steering/tech.md": {
-    "mtime": 1797752420.5470562,
-    "seen": 1797752481.8484774,
-    "ast_hash": "690e06bfd71b0be5093f5a141034c71c",
+    "mtime": 1797753545.7162619,
+    "seen": 1797753670.1947947,
+    "ast_hash": "5f0d50b01e886836cf4cabe8638ea921",
     "semantic_hash": ""
   },
   "README_MUSIC.md": {
-    "mtime": 1779623421.087578,
-    "seen": 1797751254.385812,
-    "ast_hash": "ecac2ca05cd00d24e89cf1be37c10f85",
+    "mtime": 1797753556.381574,
+    "seen": 1797753670.1947958,
+    "ast_hash": "dd38a7de769e74e892d3a8817ff5d586",
     "semantic_hash": ""
   },
   "data/context.md": {
@@ -438,9 +438,9 @@
     "semantic_hash": ""
   },
   "instructions/music/MUSIC_SETUP.md": {
-    "mtime": 1775990131.706803,
-    "seen": 1797751254.3858223,
-    "ast_hash": "1c83e7e211db4094be8d4534669c0a22",
+    "mtime": 1797753567.019373,
+    "seen": 1797753670.1948087,
+    "ast_hash": "dbc81a4dacf465c2c78395478703594e",
     "semantic_hash": ""
   },
   "instructions/music/MUSIC_SUMMARY.md": {
@@ -453,6 +453,54 @@
     "mtime": 1775990119.8311746,
     "seen": 1797751254.385824,
     "ast_hash": "1f458367066d2e20cfad9c3158b97837",
+    "semantic_hash": ""
+  },
+  ".agents/tasks/group-slash-commands/step-report.md": {
+    "mtime": 1797752547.574224,
+    "seen": 1797752555.7465584,
+    "ast_hash": "e5407a9625e0b19b1d389ba38ba2ef5d",
+    "semantic_hash": ""
+  },
+  ".agents/tasks/group-slash-commands/review.json": {
+    "mtime": 1797752967.5150306,
+    "seen": 1797753670.1946983,
+    "ast_hash": "172f18cbf30488696c52ecdb0579b49b",
+    "semantic_hash": ""
+  },
+  "src/music/ytdlpOptions.js": {
+    "mtime": 1797753506.4138227,
+    "seen": 1797753670.1947756,
+    "ast_hash": "be6b419358b338dea41a19d5d835b6c9",
+    "semantic_hash": ""
+  },
+  ".agents/tasks/fix-ytdlp-cookies/commit-msg.txt": {
+    "mtime": 1797753661.6295257,
+    "seen": 1797753670.194781,
+    "ast_hash": "17510e57e57df4263e2c17fe975f438d",
+    "semantic_hash": ""
+  },
+  ".agents/tasks/group-slash-commands/review.md": {
+    "mtime": 1797752962.5994334,
+    "seen": 1797753670.1947823,
+    "ast_hash": "f97f828d6e69506d5f9c6b0ce828be71",
+    "semantic_hash": ""
+  },
+  ".agents/tasks/fix-ytdlp-cookies/review.json": {
+    "mtime": 1797753750.3766842,
+    "seen": 1797753902.5663733,
+    "ast_hash": "a1e8b582bcf9c19cd9037863cc3f2af0",
+    "semantic_hash": ""
+  },
+  ".agents/tasks/fix-ytdlp-cookies/review.md": {
+    "mtime": 1797753750.3354316,
+    "seen": 1797753902.5665781,
+    "ast_hash": "cfeae21a6e8393a100a634e41a810a92",
+    "semantic_hash": ""
+  },
+  ".agents/tasks/fix-ytdlp-cookies/step-report.md": {
+    "mtime": 1797753870.8717208,
+    "seen": 1797753902.5665812,
+    "ast_hash": "be95146183f13db8faaacb0532df1d98",
     "semantic_hash": ""
   }
 }
