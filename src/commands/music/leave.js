@@ -4,13 +4,13 @@
  * Disconnects the bot from the voice channel.
  */
 
-const { SlashCommandBuilder } = require("discord.js");
+const { SlashCommandSubcommandBuilder } = require("discord.js");
 const musicManager = require("../../music/musicManager");
 const { createInfoEmbed, createErrorEmbed } = require("../../music/musicUtils");
 const logger = require("../../utils/logger");
 
 module.exports = {
-  data: new SlashCommandBuilder()
+  data: new SlashCommandSubcommandBuilder()
     .setName("leave")
     .setDescription("Disconnect the bot from the voice channel."),
 

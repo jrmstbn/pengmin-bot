@@ -3,11 +3,11 @@
  * Searches Giphy or Tenor and posts the top result.
  */
 
-const { SlashCommandBuilder, EmbedBuilder } = require("discord.js");
+const { SlashCommandSubcommandBuilder, EmbedBuilder } = require("discord.js");
 const { executeTool } = require("../../ai/tools");
 
 module.exports = {
-  data: new SlashCommandBuilder()
+  data: new SlashCommandSubcommandBuilder()
     .setName("gif")
     .setDescription("Retrieve a GIF from the Protocol Network archives.")
     .addStringOption((opt) =>

@@ -4,12 +4,12 @@
  * Resumes paused song playback.
  */
 
-const { SlashCommandBuilder } = require("discord.js");
+const { SlashCommandSubcommandBuilder } = require("discord.js");
 const musicManager = require("../../music/musicManager");
 const { createErrorEmbed, createInfoEmbed } = require("../../music/musicUtils");
 
 module.exports = {
-  data: new SlashCommandBuilder()
+  data: new SlashCommandSubcommandBuilder()
     .setName("resume")
     .setDescription("Resume the paused song."),
 

@@ -6,13 +6,13 @@
  * For persistent/multi-round games, move state to memoryManager.
  */
 
-const { SlashCommandBuilder } = require("discord.js");
+const { SlashCommandSubcommandBuilder } = require("discord.js");
 
 // Track active games per channel to prevent duplicates.
 const activeGames = new Set();
 
 module.exports = {
-  data: new SlashCommandBuilder()
+  data: new SlashCommandSubcommandBuilder()
     .setName("guess")
     .setDescription("Initiate a Protocol Number Calibration test.")
     .addIntegerOption((opt) =>

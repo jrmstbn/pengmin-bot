@@ -7,7 +7,7 @@ A Discord bot that embodies **the Endministrator** — a stoic, analytical AI gu
 - **AI Conversation**: Responds to @mentions and DMs in character as the Endministrator, using OpenAI GPT with tool calling (web search, news, GIFs, current time).
 - **Persistent Memory**: Tracks per-user conversation history across sessions with automatic summarization when history grows long. Backed by PostgreSQL when configured.
 - **Music Playback**: Full Discord music bot via DisTube + yt-dlp. Supports YouTube search/URLs, queue management, looping, volume, and pause/resume.
-- **Slash Commands**: Utility commands (ping, help, userinfo, memory) and fun commands (gif, guess game).
+- **Slash Commands**: Grouped commands keep the picker clean — `/music` (play, search, queue, pause, resume, skip, stop, loop, volume, nowplaying, leave) and `/games` (trivia, rps, wordscramble, coinflip, guess, gif), plus flat utility commands (ping, help, userinfo, memory, persona, proactive). `/help` lists everything by category.
 
 ## Persona
 

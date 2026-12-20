@@ -4,13 +4,13 @@
  * Skips the current song and plays the next one in the queue.
  */
 
-const { SlashCommandBuilder } = require("discord.js");
+const { SlashCommandSubcommandBuilder } = require("discord.js");
 const musicManager = require("../../music/musicManager");
 const { createNowPlayingEmbed, createErrorEmbed, createInfoEmbed } = require("../../music/musicUtils");
 const logger = require("../../utils/logger");
 
 module.exports = {
-  data: new SlashCommandBuilder()
+  data: new SlashCommandSubcommandBuilder()
     .setName("skip")
     .setDescription("Skip the current song and play the next one."),
 

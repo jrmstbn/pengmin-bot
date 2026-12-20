@@ -6,7 +6,7 @@
  * PvP:  both players pick independently (hidden until both submit), then reveal.
  */
 
-const { SlashCommandBuilder, ButtonStyle } = require("discord.js");
+const { SlashCommandSubcommandBuilder, ButtonStyle } = require("discord.js");
 const logger = require("../../utils/logger");
 const {
   checkAndLock, unlock,
@@ -38,7 +38,7 @@ function pickBotMove() {
 }
 
 module.exports = {
-  data: new SlashCommandBuilder()
+  data: new SlashCommandSubcommandBuilder()
     .setName("rps")
     .setDescription("Rock. Paper. Scissors. The Protocol Network arbitrates.")
     .addStringOption((opt) =>

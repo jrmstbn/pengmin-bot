@@ -4,12 +4,12 @@
  * Sets the loop mode: off, one (repeat current), all (repeat queue).
  */
 
-const { SlashCommandBuilder } = require("discord.js");
+const { SlashCommandSubcommandBuilder } = require("discord.js");
 const musicManager = require("../../music/musicManager");
 const { createInfoEmbed, createErrorEmbed } = require("../../music/musicUtils");
 
 module.exports = {
-  data: new SlashCommandBuilder()
+  data: new SlashCommandSubcommandBuilder()
     .setName("loop")
     .setDescription("Set the loop mode.")
     .addStringOption((opt) =>

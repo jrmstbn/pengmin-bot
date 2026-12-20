@@ -9,7 +9,7 @@
  *       then reveal simultaneously. Win = correct answer (draw if both right).
  */
 
-const { SlashCommandBuilder, ButtonStyle } = require("discord.js");
+const { SlashCommandSubcommandBuilder, ButtonStyle } = require("discord.js");
 const { randomUUID } = require("crypto");
 const logger = require("../../utils/logger");
 const { chat } = require("../../ai/aiService");
@@ -28,7 +28,7 @@ const ANSWER_TIMEOUT_MS = 30_000;
 const LABELS = ["A", "B", "C", "D"];
 
 module.exports = {
-  data: new SlashCommandBuilder()
+  data: new SlashCommandSubcommandBuilder()
     .setName("trivia")
     .setDescription("Test your knowledge. The Protocol Network is watching.")
     .addStringOption((opt) =>

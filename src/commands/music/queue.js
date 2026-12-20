@@ -4,12 +4,12 @@
  * Displays the current music queue.
  */
 
-const { SlashCommandBuilder } = require("discord.js");
+const { SlashCommandSubcommandBuilder } = require("discord.js");
 const musicManager = require("../../music/musicManager");
 const { createQueueEmbed } = require("../../music/musicUtils");
 
 module.exports = {
-  data: new SlashCommandBuilder()
+  data: new SlashCommandSubcommandBuilder()
     .setName("queue")
     .setDescription("Display the current music queue."),
 

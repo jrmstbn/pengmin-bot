@@ -4,12 +4,12 @@
  * Displays the currently playing song.
  */
 
-const { SlashCommandBuilder } = require("discord.js");
+const { SlashCommandSubcommandBuilder } = require("discord.js");
 const musicManager = require("../../music/musicManager");
 const { createNowPlayingEmbed, createErrorEmbed } = require("../../music/musicUtils");
 
 module.exports = {
-  data: new SlashCommandBuilder()
+  data: new SlashCommandSubcommandBuilder()
     .setName("nowplaying")
     .setDescription("Display the currently playing song."),
 

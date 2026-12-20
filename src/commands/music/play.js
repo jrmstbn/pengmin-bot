@@ -8,7 +8,7 @@
  *   4. The central handler in musicManager dispatches to our callback → editReply()
  */
 
-const { SlashCommandBuilder, PermissionsBitField } = require("discord.js");
+const { SlashCommandSubcommandBuilder, PermissionsBitField } = require("discord.js");
 const musicManager = require("../../music/musicManager");
 const {
   createNowPlayingEmbed,
@@ -18,7 +18,7 @@ const {
 const logger = require("../../utils/logger");
 
 module.exports = {
-  data: new SlashCommandBuilder()
+  data: new SlashCommandSubcommandBuilder()
     .setName("play")
     .setDescription("Search and play a song or add it to the queue.")
     .addStringOption((opt) =>

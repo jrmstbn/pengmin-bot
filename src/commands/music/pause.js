@@ -4,12 +4,12 @@
  * Pauses the current song playback.
  */
 
-const { SlashCommandBuilder } = require("discord.js");
+const { SlashCommandSubcommandBuilder } = require("discord.js");
 const musicManager = require("../../music/musicManager");
 const { createErrorEmbed, createInfoEmbed } = require("../../music/musicUtils");
 
 module.exports = {
-  data: new SlashCommandBuilder()
+  data: new SlashCommandSubcommandBuilder()
     .setName("pause")
     .setDescription("Pause the current song."),
 

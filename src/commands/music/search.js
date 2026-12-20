@@ -11,7 +11,7 @@
  */
 
 const {
-  SlashCommandBuilder,
+  SlashCommandSubcommandBuilder,
   StringSelectMenuBuilder,
   StringSelectMenuOptionBuilder,
   ActionRowBuilder,
@@ -71,7 +71,7 @@ function searchYouTube(query, count) {
 }
 
 module.exports = {
-  data: new SlashCommandBuilder()
+  data: new SlashCommandSubcommandBuilder()
     .setName("search")
     .setDescription("Search YouTube and choose a song from the top results.")
     .addStringOption((opt) =>
@@ -87,7 +87,7 @@ module.exports = {
 
     if (!voiceChannel) {
       return interaction.reply({
-        embeds: [createErrorEmbed("You must be in a voice channel to use /search.")],
+        embeds: [createErrorEmbed("You must be in a voice channel to use /music search.")],
         flags: 64,
       });
     }
@@ -114,7 +114,7 @@ module.exports = {
     } catch (err) {
       logger.error(`[Search] yt-dlp search failed for "${query}":`, err.message);
       return interaction.editReply({
-        embeds: [createErrorEmbed("Search failed. Try a different query or use `/play` directly.")],
+        embeds: [createErrorEmbed("Search failed. Try a different query or use `/music play` directly.")],
       });
     }
 

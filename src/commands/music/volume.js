@@ -5,12 +5,12 @@
  * DisTube uses 0-100 natively — no conversion needed.
  */
 
-const { SlashCommandBuilder } = require("discord.js");
+const { SlashCommandSubcommandBuilder } = require("discord.js");
 const musicManager = require("../../music/musicManager");
 const { createInfoEmbed, createErrorEmbed } = require("../../music/musicUtils");
 
 module.exports = {
-  data: new SlashCommandBuilder()
+  data: new SlashCommandSubcommandBuilder()
     .setName("volume")
     .setDescription("Adjust the playback volume.")
     .addIntegerOption((opt) =>

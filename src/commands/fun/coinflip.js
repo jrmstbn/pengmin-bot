@@ -7,7 +7,7 @@
  *       winner = player whose pick matches the flip. Draw if both or neither match.
  */
 
-const { SlashCommandBuilder, ButtonStyle } = require("discord.js");
+const { SlashCommandSubcommandBuilder, ButtonStyle } = require("discord.js");
 const logger = require("../../utils/logger");
 const {
   checkAndLock, unlock,
@@ -36,7 +36,7 @@ function resolveCoinflip(p1pick, p2pick, flipResult) {
 }
 
 module.exports = {
-  data: new SlashCommandBuilder()
+  data: new SlashCommandSubcommandBuilder()
     .setName("coinflip")
     .setDescription("Flip a coin. The Protocol Network does not believe in luck.")
     .addStringOption((opt) =>

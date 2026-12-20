@@ -8,7 +8,7 @@
 
 | Library | Purpose |
 |---|---|
-| `discord.js` v14 | Discord client, slash commands, embeds |
+| `discord.js` v14 | Discord client, slash commands (grouped `/music` + `/games` subcommands, flat utility commands), embeds |
 | `distube` v5 | Music queue and playback orchestration |
 | `@distube/yt-dlp` | YouTube extraction via yt-dlp binary |
 | `@distube/youtube` | Additional YouTube plugin for DisTube |
@@ -40,7 +40,7 @@
 | `DB_SSL` | `false` | Set `true` for cloud Postgres (e.g. Heroku, Railway) |
 | `HEALTH_PORT` | `8080` | HTTP health check port; set `0` to disable |
 | `LOG_LEVEL` | `info` | Logging verbosity |
-| `REGISTER_COMMANDS` | `false` | Set `true` once per deploy to register slash commands |
+| `REGISTER_COMMANDS` | `false` | Set `true` once per deploy to register slash commands (music and fun files load as `/music` and `/games` subcommands; utility files stay flat) |
 
 **AI tuning (optional):**
 
@@ -86,6 +86,8 @@ npm start
 npm run dev
 
 # Register slash commands with Discord (run once per deploy)
+# The PUT replaces the full global command set, so re-registering also
+# prunes stale flat commands (e.g. the old /play, /trivia, /gif).
 REGISTER_COMMANDS=true node index.js
 # or on Windows CMD:
 set REGISTER_COMMANDS=true && node index.js

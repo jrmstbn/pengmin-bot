@@ -8,7 +8,7 @@
  * PvP:  race — first to type the correct answer wins.
  */
 
-const { SlashCommandBuilder, ButtonStyle } = require("discord.js");
+const { SlashCommandSubcommandBuilder, ButtonStyle } = require("discord.js");
 const logger = require("../../utils/logger");
 const { chat } = require("../../ai/aiService");
 const { buildSystemPrompt } = require("../../ai/prompts");
@@ -24,7 +24,7 @@ const {
 const TIMEOUT_MS = 60_000;
 
 module.exports = {
-  data: new SlashCommandBuilder()
+  data: new SlashCommandSubcommandBuilder()
     .setName("wordscramble")
     .setDescription("Unscramble the word before time runs out.")
     .addStringOption((opt) =>
