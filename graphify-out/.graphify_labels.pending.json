@@ -1,0 +1,16 @@
+{
+  "0": "musicManager.js",
+  "1": "logger.js",
+  "2": "gameUtils.js",
+  "3": "memoryManager.js",
+  "4": "package.json",
+  "5": "MusicManager",
+  "6": "bot.js",
+  "7": "tools.js",
+  "8": "proactiveEngine.js",
+  "9": "sentimentAnalyzer.js",
+  "10": "auth.js",
+  "11": "guess.js",
+  "12": "personaManager.js",
+  "13": "help.js"
+}
