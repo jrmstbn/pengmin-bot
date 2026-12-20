@@ -1,0 +1,49 @@
+feat(music): optional yt-dlp cookie auth and operator guidance for YouTube bot-check
+
+Fixes the /music play + /music search failure where yt-dlp aborts with
+"ERROR: [youtube] DKnNkqtGgzM: Sign in to confirm you're not a bot ...".
+
+- Add src/music/ytdlpOptions.js: optional YTDLP_COOKIES_FILE (preferred,
+  --cookies <path>, relative paths resolve against cwd, missing-file warn +
+  fallback) and YTDLP_COOKIES_FROM_BROWSER (--cookies-from-browser). No env
+  vars set -> zero extra args, default behavior unchanged. Cookie contents are
+  never logged.
+- Wire cookie args into every yt-dlp invocation: musicManager.ytdlpJson
+  (search resolve), ytdlpPlugin.ytdlpExec (DisTube resolve + getStreamURL),
+  and search.js searchYouTube.
+- Add --ignore-errors to both ytsearch invocations and filter null/unplayable
+  entries, so one gated search entry no longer aborts the whole search.
+- Map this failure class to an operator-facing embed message naming the env
+  var (describeYtdlpError) in play.js and search.js catch paths and DisTube
+  onErr callbacks; all other errors keep their existing generic messages.
+- Drop deprecated --no-call-home from the plugin flags (yt-dlp 2026.12 warns).
+- Docs: cookies.txt export steps in instructions/music/MUSIC_SETUP.md,
+  README_MUSIC.md debugging note, env-var table in .kiro/steering/tech.md,
+  and gitignore patterns for exported cookie files.
+
+Verification (all run on this checkout):
+- Versions: yt-dlp binary 2026.12.12 before AND after (yt-dlp --update
+  reports "up to date (stable@2026.12.12)"); @distube/yt-dlp 2.0.1 before
+  and after `pnpm update @distube/yt-dlp@latest` (2.0.1 is npm latest).
+- Direct reproduction, no cookies, project binary + project flags:
+  - video DKnNkqtGgzM metadata dump: succeeds (exit 0).
+  - ytsearch1:"sakit mo na": FAILS with the exact reported bot-check error,
+    exit 1, entries [null] (reproduced the user report).
+  - same search + --ignore-errors: SUCCEEDS, exit 0, returns playable entry
+    DKnNkqtGgzM with formats, so the search/play resolve path is fixed
+    without cookies by the latest binary plus --ignore-errors.
+  - audio stream path (dump-single-json --format ba/ba*): still FAILS with
+    the bot-check error even on the latest binary and with --ignore-errors,
+    so cookie env support is required for playback; wiring verified via
+    unit-level arg assertions because no cookies file exists on this machine.
+- node --check passed on all five changed JS files; node require-load of
+  musicManager, ytdlpPlugin, ytdlpOptions, play.js, search.js passed.
+- Unit assertions passed: default env -> [] cookie args; existing cookies file
+  -> ["--cookies", abs]; relative path resolves against cwd; browser-only ->
+  ["--cookies-from-browser", "edge"]; missing file falls back to browser;
+  describeYtdlpError(sample "Sign in to confirm" error) returns guidance
+  containing YTDLP_COOKIES_FILE, returns null for other errors, detection is
+  case-insensitive.
+- No cookies file exists on the machine, so no real-cookie run was possible;
+  no cookie file was created, read, or committed. YTDLP_PROXY left
+  unimplemented (out of scope; not needed for this reproduction).
