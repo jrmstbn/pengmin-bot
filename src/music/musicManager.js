@@ -50,11 +50,21 @@ function ytdlpJson(query) {
       { maxBuffer: 50 * 1024 * 1024 }, // 50MB — info JSON can be large
       (err, stdout, stderr) => {
         if (err) return reject(new Error(stderr || err.message));
+        let data;
         try {
-          resolve(JSON.parse(stdout));
+          data = JSON.parse(stdout);
         } catch (parseErr) {
-          reject(new Error(`yt-dlp JSON parse failed: ${stdout.slice(0, 200)}`));
+          return reject(new Error(`yt-dlp JSON parse failed: ${stdout.slice(0, 200)}`));
         }
+        // Under --ignore-errors a fully gated search still exits 0 with
+        // entries [null]. Reject with the captured stderr so the bot-check
+        // text reaches the cookie-auth guidance mapping and the log, instead
+        // of a generic "no result" failure.
+        const hasUsableEntry = Array.isArray(data?.entries)
+          ? data.entries.some((e) => e?.webpage_url || e?.url)
+          : Boolean(data?.webpage_url || data?.url);
+        if (!hasUsableEntry && stderr?.trim()) return reject(new Error(stderr.trim()));
+        resolve(data);
       }
     );
   });

@@ -61,14 +61,23 @@ function searchYouTube(query, count) {
       { maxBuffer: 50 * 1024 * 1024 },
       (err, stdout, stderr) => {
         if (err) return reject(new Error(stderr || err.message));
+        let data;
         try {
-          const data = JSON.parse(stdout);
-          // ytsearch returns a playlist-style wrapper with an entries array.
-          // Entries can be null when yt-dlp skips a failed entry.
-          resolve((data.entries ?? [data]).filter((entry) => entry?.webpage_url || entry?.url));
+          data = JSON.parse(stdout);
         } catch (parseErr) {
-          reject(new Error(`yt-dlp JSON parse failed: ${stdout.slice(0, 200)}`));
+          return reject(new Error(`yt-dlp JSON parse failed: ${stdout.slice(0, 200)}`));
         }
+        // ytsearch returns a playlist-style wrapper with an entries array.
+        // Entries can be null when yt-dlp skips a failed entry.
+        const usable = (data.entries ?? [data]).filter(
+          (entry) => entry?.webpage_url || entry?.url
+        );
+        // Under --ignore-errors a fully gated search still exits 0 with no
+        // usable entries. Reject with the captured stderr so the bot-check
+        // text reaches the cookie-auth guidance mapping and the log, instead
+        // of the generic "no results" reply.
+        if (usable.length === 0 && stderr?.trim()) return reject(new Error(stderr.trim()));
+        resolve(usable);
       }
     );
   });
